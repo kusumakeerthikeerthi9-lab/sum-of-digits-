@@ -1,0 +1,50 @@
+# Pyramid Pattern Program
+
+## Description
+
+This project contains a simple program to print a pyramid pattern using stars (`*`).
+
+## Example Output
+
+```text
+    *
+   * *
+  * * *
+ * * * *
+* * * * *
+```
+
+## How It Works
+
+The program uses a loop to:
+
+1. Add spaces before the stars.
+2. Print the required number of stars on each row.
+3. Repeat the process until the pyramid is complete.
+
+## Program
+
+```python
+n = 5
+
+for i in range(1, n + 1):
+    print(" " * (n - i) + "* " * i)
+```
+
+## Requirements
+
+* Python 3.x
+
+## How to Run
+
+1. Clone or download this repository.
+2. Open the project folder in a terminal.
+3. Run:
+
+```bash
+python pyramid.py
+```
+
+## Author
+
+Your Name

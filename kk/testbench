@@ -1,0 +1,33 @@
+## Testbench
+
+The following test cases can be used to verify the pyramid program.
+
+| Test Case | Input (`n`) | Expected Output |
+| --------- | ----------: | --------------- |
+| 1         |           1 | `*`             |
+| 2         |           2 | 2-row pyramid   |
+| 3         |           3 | 3-row pyramid   |
+| 4         |           5 | 5-row pyramid   |
+| 5         |          10 | 10-row pyramid  |
+
+### Test Case Example
+
+**Input:**
+
+```text
+5
+```
+
+**Expected Output:**
+
+```text
+    *
+   * *
+  * * *
+ * * * *
+* * * * *
+```
+
+### Result
+
+The program passes the test cases when the generated pyramid matches the expected output for the given input.
